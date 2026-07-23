@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/tmp/harbor-check-lwbk265h/check-log-report"
+    },
+    "trial_name": "check-log-report__zyE9RPK",
+    "trials_dir": "jobs/2026-07-23__19-59-04",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "claude-sonnet-4-6"
+    },
+    "job_id": "b4b12ca6-1f27-4ece-a773-c244e09d3e4b"
+}

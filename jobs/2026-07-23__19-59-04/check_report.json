@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "checks": {},
+      "cost_usd": null,
+      "task_name": "log-report",
+      "error": "Check trial failed with AgentSetupTimeoutError: Agent setup timed out after 360.0 seconds\nTrial artifacts: jobs/2026-07-23__19-59-04/check-log-report__zyE9RPK"
+    }
+  ]
+}

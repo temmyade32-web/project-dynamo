@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "log-report"
+    },
+    "trial_name": "log-report__EGRxdug",
+    "trials_dir": "jobs/2026-07-23__20-08-21",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "c61d3ccc-1039-4a79-9a58-0370be9d2ba0"
+}
